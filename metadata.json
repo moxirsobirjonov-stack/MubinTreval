@@ -1,0 +1,5 @@
+{
+  "name": "Mubin Travel",
+  "description": "Sizning orzuingizdagi sayohatlar hamkori. Dunyo bo'ylab unutilmas turlar va ziyoratlar.",
+  "requestFramePermissions": ["geolocation"]
+}
